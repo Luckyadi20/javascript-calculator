@@ -65,25 +65,33 @@
     background-color: #ced4da;
     color: rgb(78, 69, 69);
 }
+#keys div {
+    display: flex;
+    gap: 2px;
+}
 
 @media screen and (max-width: 600px) {
     #calculator {
-        max-width: 300px;
+        width: 100%;
+        max-width: 360px;
+        height: auto;
     }
 
     #display {
-        height: 100px;
+        width: 100%;
     }
 
     #displayScreen {
-        font-size: 25px;
+        width: 90%;
     }
 
     #keys {
+        width: 100%;
         height: 380px;
     }
 
     #keys button {
-        font-size: 20px;
+        width: 25%;
+        height: 100%;
     }
 }
