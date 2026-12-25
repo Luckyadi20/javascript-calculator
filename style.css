@@ -80,11 +80,11 @@ body {
     }
 
     #display {
-        height: 120px;
+        height: 100px;
     }
 
     #displayScreen {
-        font-size: 32px;
+        font-size: 25px;
     }
 
     #keys {
@@ -92,6 +92,6 @@ body {
     }
 
     #keys button {
-        font-size: 26px;
+        font-size: 20px;
     }
 }
