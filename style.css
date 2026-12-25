@@ -1,6 +1,7 @@
-*{
+* {
     box-sizing: border-box;
 }
+
 #body {
     display: flex;
     justify-content: center;
@@ -73,7 +74,4 @@
     #calculator {
         width: 300px;
     }
-    #keys {
-        width: 72px;
-    height: 58px;
 }
