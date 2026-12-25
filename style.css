@@ -76,6 +76,22 @@ body {
 
 @media screen and (max-width: 1024px) {
     #calculator {
-        width: 300px;
+        max-width: 380px;
+    }
+
+    #display {
+        height: 120px;
+    }
+
+    #displayScreen {
+        font-size: 32px;
+    }
+
+    #keys {
+        height: 380px;
+    }
+
+    #keys button {
+        font-size: 26px;
     }
 }
