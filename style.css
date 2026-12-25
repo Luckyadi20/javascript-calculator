@@ -42,7 +42,6 @@
     display: grid;
     grid-template-rows: repeat(5, 1fr);
     gap: 2px;
-    box-shadow: 0px 0px 5px rgba(0, 0, 0, 1);
 }
 
 #keys button {
